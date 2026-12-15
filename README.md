@@ -1,6 +1,7 @@
 # Lending Club | 대출 미완제율 탐색적 자료분석
 
 2026학년도 2학기 자료탐색방법론 10조 팀 프로젝트입니다. 실제 대출 데이터에서 연소득, DTI, FICO 신용등급과 대출 미완제율의 관계를 탐색했습니다.
+[![View Presentation](https://img.shields.io/badge/VIEW-PRESENTATION-242424?style=for-the-badge)](https://chlorophyte1204.github.io/lending-club-EDA/)
 
 ## 결과물
 
